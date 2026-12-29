@@ -4,7 +4,7 @@
 
 ## Изтегли
 
-Сега е версия **0.220** от 27.12.2026. Ако имаш по-стара, изтегли новата: различните версии не работят заедно.
+Сега е версия **0.222** от 29.12.2026. Ако имаш по-стара, изтегли новата: различните версии не работят заедно.
 
 - **[За Windows (312 MB)](https://github.com/ilianmilenov12-max/beak-quiet-test/releases/latest/download/BeakQuiet-Windows.zip)**
 - **[За Mac (336 MB)](https://github.com/ilianmilenov12-max/beak-quiet-test/releases/latest/download/BeakQuiet-Mac.zip)**
